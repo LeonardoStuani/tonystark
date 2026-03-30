@@ -1,15 +1,22 @@
-# React 3D Project
+# Projeto 3D com React
+
+Um aplicativo React com efeitos de partículas 3D e rastreamento de mãos, criado com Vite.
 
 A React application with 3D particle effects and hand tracking, created using Vite.
 
-## Features
+## Funcionalidades
 
-- Interactive 3D particle shapes (Saturn, Heart, Sphere)
-- Hand tracking using MediaPipe
-- Gesture controls (pinch to zoom, hand movement to rotate)
-- Responsive design for mobile, tablet, and desktop
-- Real-time particle interaction with hand position
-- Footer with logo and link to portfolio
+Formas 3D interativas com partículas (Saturno, Coração, Esfera)
+
+Rastreamento de mãos usando MediaPipe
+
+Controles por gestos (pinça para zoom, movimento da mão para rotacionar)
+
+Design responsivo para celular, tablet e desktop
+
+Interação em tempo real das partículas com a posição da mão
+
+Rodapé com logo e link para o portfólio
 
 ## Installation
 
@@ -23,7 +30,7 @@ npm install
 npm run dev
 ```
 
-The application will be available at http://localhost:5173
+O aplicativo estará disponível em http://localhost:5173
 
 ## Build
 
@@ -31,27 +38,27 @@ The application will be available at http://localhost:5173
 npm run build
 ```
 
-## Preview Build
+## Pré-visualizar Build
 
 ```bash
 npm run preview
 ```
 
-## Controls
+## Controles
 
-- **Mouse wheel** or **+/- buttons**: Zoom in/out
-- **Pinch gesture** (thumb and index finger): Zoom in/out
-- **Hand movement left/right**: Rotate the shape
-- **Rotation buttons (↶ ↷)**: Precise rotation control
-- **Shape buttons**: Switch between Saturn, Heart, and Sphere
+Roda do mouse ou botões +/–: Zoom in/out
 
-## Requirements
+Gesto de pinça (polegar e indicador): Zoom in/out
 
-- Modern browser with camera access
-- MediaPipe Camera Utils (loaded via CDN in index.html)
+Movimento da mão para esquerda/direita: Rotacionar a forma
 
-## Credits
+Botões de rotação (↶ ↷): Controle preciso de rotação
 
-- Created to [AG Portfolio](https://ag-one.netlify.app/)
+Botões de formas: Alternar entre Saturno, Coração e Esfera
 
+## Requisitos
+
+Navegador moderno com acesso à câmera
+
+MediaPipe Camera Utils (carregado via CDN no index.html)
 
